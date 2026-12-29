@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "2.0.15",
-  "url": "https://github.com/dreamhell33/amire/releases/download/v2.0.15/amire.apk",
-  "sha256": "3d5c6094d7dd0dacb82334f11738d4c1dd3a832b8a8e8280b913188695ffeee1",
-  "notas": "Nuevas secciones de aviso legal, privacidad y fuentes; buscador de líneas de atención por municipio; ruta visual para saber qué hacer y a dónde ir; cómo ayudar a alguien y apoyo a personas mayores; y el botón de ayuda siempre visible."
+  "versionCode": 38,
+  "versionName": "2.0.18",
+  "url": "https://github.com/draegis-sec/amire/releases/download/v2.0.18/amire.apk",
+  "sha256": "de012f9bf5b8349e843240b9b6e17c16e1b5ef6bc8d98a3846cb26cd40a9bed8",
+  "notas": "Rediseño accesible: modo claro y modo oscuro con un botón arriba para alternar, letras y tarjetas de alto contraste pensadas para baja visión, y el fondo elegido ahora decora la cabecera manteniendo el texto siempre legible. Varias mejoras de navegación."
 }
