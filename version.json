@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "2.0.20",
-  "url": "https://github.com/draegis-sec/amire/releases/download/v2.0.20/amire.apk",
-  "sha256": "fa238083c956088e4276e2b0e26d19ba1cdcfaf3911a2faea5f93efcf2365803",
-  "notas": "Miniaturas del selector de fondo con el color real de cada portada. Incluye las mejoras de accesibilidad previas: modo claro y oscuro, alto contraste y fondo como portada."
+  "versionCode": 41,
+  "versionName": "2.0.21",
+  "url": "https://github.com/draegis-sec/amire/releases/download/v2.0.21/amire.apk",
+  "sha256": "dc028d1569c246a457cf79a525d67fda41f99d5fbbb72dfbac498afe6d9e1c0e",
+  "notas": "Interfaz más fluida: la pantalla ya no salta al inicio al tocar un sonido o cambiar una opción (conserva tu posición). Foco visible al navegar con teclado y el saludo ya no queda tapado por los botones del encabezado. Incluye las mejoras de accesibilidad previas."
 }
